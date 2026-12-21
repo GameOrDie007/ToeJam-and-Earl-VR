@@ -6,15 +6,17 @@ A full decompilation of the 1991 Sega Genesis game ToeJam & Earl: every routine 
 rebuilt in C, then brought into VR by Game Or Die. Each level of Earth floats as an island on a table in front of you, with
 ToeJam, Earl, the Earthlings and the presents in 3D. Stand on the level beside ToeJam, or see through his eyes. Take a
 present off your belt and pull it open with both hands, throw tomatoes by swinging, and ride the elevator up with him.
-Two players on one PC, and it plays flat on a monitor too.
+Two players on one PC, and it plays flat on a monitor too. It also runs on its own on Quest 3 and Steam Frame.
 
 ## What you need
 
-- A Windows 10 or 11 PC and a PC VR headset (SteamVR, Virtual Desktop or any OpenXR runtime). No headset: it plays flat.
+- To play on a PC: Windows 10 or 11 and a PC VR headset (SteamVR, Virtual Desktop or any OpenXR runtime). No headset: it
+  plays flat.
+- To play on the headset itself: a Quest 3 or a Steam Frame, and a Windows PC once, to install it.
 - Your own cartridge image of ToeJam & Earl (World) (Rev A): 1 MB, usually a .md, .bin or .gen file, or a zip holding
   it. It is not included.
 
-## Install
+## Install on a PC
 
 One click with the Game Or Die Installer: https://gameordie.net/mods
 
@@ -31,6 +33,18 @@ slots.
 The game's folder is portable: your saves, settings and cartridge image are kept inside it (`save` and `roms`), so you
 can copy it to another drive or PC. To remove the game, run `Uninstall.bat` in its folder (your saves stay). To send
 us logs, run `Collect logs.bat`: it puts one zip on your desktop.
+
+## Install on Quest 3 or Steam Frame
+
+Download `ToeJam-Earl-VR-1.0-Quest-and-Steam-Frame.zip` and unzip it on your PC.
+
+- Quest 3: turn on Developer mode, plug the headset into the PC, and double-click `Setup.bat`. The game is then in the
+  headset's Library, under Unknown Sources.
+- Steam Frame: turn on Developer Mode, set a user password and install Lepton, then double-click `Setup Steam Frame.bat`.
+  The game is then in the Frame's Library.
+
+On the headset itself the game is for one player, without passthrough. The README in the zip has each step. Setup finds your cartridge image on the PC and puts it on the headset, and keeps a copy
+of your saves on the PC every time it runs.
 
 ## For tools and hubs
 
