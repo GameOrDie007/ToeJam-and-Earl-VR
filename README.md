@@ -18,7 +18,8 @@ Two players on one PC, and it plays flat on a monitor too. It also runs on its o
 
 ## Install on a PC
 
-One click with the Game Or Die Installer: https://gameordie.net/mods
+**The easy way (Windows):** download **[ToeJam and Earl VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/ToeJam.and.Earl.VR.Installer.exe)**, double-click it and press **INSTALL**.
+On Linux? [Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/tag/linux).
 
 Or by hand: download `ToeJam-and-Earl-VR-1.0-PCVR.zip`, unzip it, and double-click `Setup.bat`. Setup installs the
 game for you (no administrator) and finds your cartridge image in the usual places: your Desktop, Documents and
